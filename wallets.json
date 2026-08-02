@@ -1,0 +1,700 @@
+{
+  "aeternity": {
+    "chains": [
+      "aeternity"
+    ],
+    "wallets": [
+      "ak_y3BN7S4qPrBquK73jwcCx32sDAvzLbw56GZ3GkE5FTF22QGWf"
+    ]
+  },
+  "akash": {
+    "chains": [
+      "akash"
+    ],
+    "wallets": [
+      "akash1ahcqwul0kj3zws36295hgt54ygkq8uunvkjzwd"
+    ]
+  },
+  "aleo": {
+    "chains": [
+      "aleo"
+    ],
+    "wallets": []
+  },
+  "aleph_zero": {
+    "chains": [
+      "aleph_zero"
+    ],
+    "wallets": []
+  },
+  "algorand": {
+    "chains": [
+      "algorand"
+    ],
+    "wallets": [
+      "QWLLRYEZ6WN3VR4UEQQXTI5FJQZWCMV3PIM2WLYZMU46ZON22S5YTQB46A"
+    ]
+  },
+  "aptos": {
+    "chains": [
+      "aptos"
+    ],
+    "wallets": [
+      "0xd075c503207f4cc35c80c30e33b020d2a9c58ccfa40769913d0b3afeefffe923"
+    ]
+  },
+  "ark": {
+    "chains": [
+      "ark"
+    ],
+    "wallets": []
+  },
+  "astar": {
+    "chains": [
+      "astar"
+    ],
+    "wallets": []
+  },
+  "avalanche_x_chain": {
+    "chains": [
+      "avalanche_x_chain"
+    ],
+    "wallets": []
+  },
+  "beldex": {
+    "chains": [
+      "beldex"
+    ],
+    "wallets": []
+  },
+  "bitcoin": {
+    "chains": [
+      "bitcoin"
+    ],
+    "wallets": [
+      "bc1qca3y3f2glmc8p46djzhw9wpdrhlrs77c7jnzuh"
+    ]
+  },
+  "bitcoin_cash": {
+    "chains": [
+      "bitcoin_cash"
+    ],
+    "wallets": [
+      "bitcoincash:qzeeqt9gkvqck6y9efckv8pylx6g2gevtswu8v979y"
+    ]
+  },
+  "bitcoin_sv": {
+    "chains": [
+      "bitcoin_sv"
+    ],
+    "wallets": []
+  },
+  "bittensor": {
+    "chains": [
+      "bittensor"
+    ],
+    "wallets": []
+  },
+  "bouncebit": {
+    "chains": [
+      "bouncebit"
+    ],
+    "wallets": [
+      "0xD8ffc75B7Ae84CF01fca36dd8C66898a59ac6F82"
+    ]
+  },
+  "canton_network": {
+    "chains": [
+      "canton_network"
+    ],
+    "wallets": []
+  },
+  "cardano": {
+    "chains": [
+      "cardano"
+    ],
+    "wallets": [
+      "addr1q8hqj4gkwl3yxl7m66cxd49nky72qxazjdy0yfk6rvj3gs6d672pzl4uxe6cxzqlyufq9u3rpcad5r70fuy7ys08rasqqh0mdc"
+    ]
+  },
+  "casper": {
+    "chains": [
+      "casper"
+    ],
+    "wallets": []
+  },
+  "celestia": {
+    "chains": [
+      "celestia"
+    ],
+    "wallets": [
+      "celestia1ahcqwul0kj3zws36295hgt54ygkq8uuns8w4d6"
+    ]
+  },
+  "cosmos_hub": {
+    "chains": [
+      "cosmos_hub"
+    ],
+    "wallets": [
+      "cosmos1ahcqwul0kj3zws36295hgt54ygkq8uunpdl9hh"
+    ]
+  },
+  "cronos_pos": {
+    "chains": [
+      "cronos_pos"
+    ],
+    "wallets": [
+      "cro18nhk6me4p5ftjmqhxtq5xhenzxxf0vzs7lx6mx"
+    ]
+  },
+  "dash": {
+    "chains": [
+      "dash"
+    ],
+    "wallets": [
+      "XbJNtEm7kpJ3xjRZ3kz9Qf3N41JcdC83iA"
+    ]
+  },
+  "decred": {
+    "chains": [
+      "decred"
+    ],
+    "wallets": [
+      "DsmmThXLKrC6Na7bSSB7aS43A9cfe672Z1q"
+    ]
+  },
+  "digibyte": {
+    "chains": [
+      "digibyte"
+    ],
+    "wallets": [
+      "dgb1q92f6zv07t4t303gmflzftl80kyh2cpu627heg2"
+    ]
+  },
+  "dogecoin": {
+    "chains": [
+      "dogecoin"
+    ],
+    "wallets": [
+      "DEtSrYww21mYhhR93RUiEt6zP8QVH3Lh3J"
+    ]
+  },
+  "dydx": {
+    "chains": [
+      "dydx"
+    ],
+    "wallets": [
+      "dydx1ahcqwul0kj3zws36295hgt54ygkq8uung53phq"
+    ]
+  },
+  "ecash": {
+    "chains": [
+      "ecash"
+    ],
+    "wallets": [
+      "ecash:qph98s33xtw4q4wta7rm6whhve6m3aekvyfdyquwhe"
+    ]
+  },
+  "electroneum": {
+    "chains": [
+      "electroneum"
+    ],
+    "wallets": []
+  },
+  "enjin": {
+    "chains": [
+      "enjin"
+    ],
+    "wallets": []
+  },
+  "ergo": {
+    "chains": [
+      "ergo"
+    ],
+    "wallets": []
+  },
+  "ethereum_virtual_machine": {
+    "chains": [
+      "arbitrum",
+      "avalanche_c_chain",
+      "base",
+      "berachain",
+      "binance_smart_chain",
+      "blast",
+      "celo",
+      "chiliz",
+      "conflux_espace",
+      "core_dao",
+      "dymension_evm",
+      "ethereum",
+      "ethereum_classic",
+      "ethereum_pow",
+      "flare",
+      "graphlinq",
+      "hyperevm",
+      "kaia",
+      "linea",
+      "manta_pacific",
+      "megaeth",
+      "merlin_chain",
+      "metal_l2",
+      "metis_andromeda",
+      "monad",
+      "optimism",
+      "plasma",
+      "polygon",
+      "qie_blockchain",
+      "rootstock",
+      "sonic",
+      "stable",
+      "story",
+      "stratis_evm",
+      "taiko",
+      "vechain",
+      "viction",
+      "zetachain",
+      "zksync_era"
+    ],
+    "wallets": [
+      "0xD8ffc75B7Ae84CF01fca36dd8C66898a59ac6F82"
+    ]
+  },
+  "fetch_ai": {
+    "chains": [
+      "fetch_ai"
+    ],
+    "wallets": [
+      "fetch1ahcqwul0kj3zws36295hgt54ygkq8uunjskp4q"
+    ]
+  },
+  "filecoin": {
+    "chains": [
+      "filecoin"
+    ],
+    "wallets": [
+      "f1sbkmhglmr2wbqafblxvpmcftlgof635lakpf2ma"
+    ]
+  },
+  "firo": {
+    "chains": [
+      "firo"
+    ],
+    "wallets": [
+      "aJPq8vMHR9zAmerErGeEaZDp3Rr4J2WUai"
+    ]
+  },
+  "flow": {
+    "chains": [
+      "flow"
+    ],
+    "wallets": []
+  },
+  "harmony": {
+    "chains": [
+      "harmony"
+    ],
+    "wallets": [
+      "one18q9mhj9wc7dar2h48c299pl55av78mx5p2dwlz"
+    ]
+  },
+  "hedera": {
+    "chains": [
+      "hedera"
+    ],
+    "wallets": [
+      "0.0.302a300506032b657003210071050255dee0c1cdbc7e85600d9777251067e24396c648f6476303ef27c9abbb"
+    ]
+  },
+  "hive": {
+    "chains": [
+      "hive"
+    ],
+    "wallets": []
+  },
+  "initia": {
+    "chains": [
+      "initia"
+    ],
+    "wallets": []
+  },
+  "injective": {
+    "chains": [
+      "injective"
+    ],
+    "wallets": [
+      "inj1mrluwkm6apx0q872xmwcce5f3fv6cmuz4nj0vp"
+    ]
+  },
+  "internet_computer": {
+    "chains": [
+      "internet_computer"
+    ],
+    "wallets": [
+      "ceb44d17349ba05e4f88bf508a7d50fddadf968237ec9bc163a22db368d761ac"
+    ]
+  },
+  "iost": {
+    "chains": [
+      "iost"
+    ],
+    "wallets": [
+      "Gbu6uhvh8csQFZYvJpTvV9dFyQY58uZhKuXCwV1ZdHc1"
+    ]
+  },
+  "iota": {
+    "chains": [
+      "iota"
+    ],
+    "wallets": []
+  },
+  "kaspa": {
+    "chains": [
+      "kaspa"
+    ],
+    "wallets": []
+  },
+  "kava": {
+    "chains": [
+      "kava"
+    ],
+    "wallets": [
+      "kava1yx4ct36sac8sqeazagj8hgy9awasuhxr7am5rd"
+    ]
+  },
+  "kusama": {
+    "chains": [
+      "kusama"
+    ],
+    "wallets": [
+      "GHrUdaScKLCoYbyTuh5h41EcSyRtxncr5WocGCpXxNsMiXF"
+    ]
+  },
+  "liquid_network": {
+    "chains": [
+      "liquid_network"
+    ],
+    "wallets": []
+  },
+  "litecoin": {
+    "chains": [
+      "litecoin"
+    ],
+    "wallets": [
+      "ltc1qeue3ksj7dlmnzr8xxcyws8qyqsxfgyv6z0znk3"
+    ]
+  },
+  "monero": {
+    "chains": [
+      "monero"
+    ],
+    "wallets": []
+  },
+  "multiversx": {
+    "chains": [
+      "multiversx"
+    ],
+    "wallets": [
+      "erd18vydhheyt24x0pc9tq69602sn4mjsuq7vc0xh2cfdys3p4cxdneq7gkpdm"
+    ]
+  },
+  "nano": {
+    "chains": [
+      "nano"
+    ],
+    "wallets": [
+      "nano_3pxoszx9up8xk6kfcoiw46hws79k8tbopwmz7wqxgi4agt77gtgqnxbnrupn"
+    ]
+  },
+  "near": {
+    "chains": [
+      "near"
+    ],
+    "wallets": [
+      "f3456a61a8b22860dfe7ac8bb040c79c2db15083047248292cbdd48fd946a3c5"
+    ]
+  },
+  "nem": {
+    "chains": [
+      "nem"
+    ],
+    "wallets": []
+  },
+  "neo": {
+    "chains": [
+      "neo"
+    ],
+    "wallets": [
+      "AUc2w28Jjnm3W3khnVzxebsk8NiPsnEqyJ"
+    ]
+  },
+  "nervos": {
+    "chains": [
+      "nervos"
+    ],
+    "wallets": [
+      "ckb1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqtd7ham6suvp4ea5thh3n6e9dxjnk389jsgxzcrc"
+    ]
+  },
+  "oasis": {
+    "chains": [
+      "oasis"
+    ],
+    "wallets": [
+      "oasis1qr7df5a7tvfrfxtj0jc848gpgvc85jnfgsg77ww9"
+    ]
+  },
+  "ontology": {
+    "chains": [
+      "ontology"
+    ],
+    "wallets": [
+      "AXTuEzo8PsGy1DoVf43JhWQiBnyqXpnT4x"
+    ]
+  },
+  "osmosis": {
+    "chains": [
+      "osmosis"
+    ],
+    "wallets": [
+      "osmo1ahcqwul0kj3zws36295hgt54ygkq8uunfkv4p9"
+    ]
+  },
+  "pirate_chain": {
+    "chains": [
+      "pirate_chain"
+    ],
+    "wallets": []
+  },
+  "pivx": {
+    "chains": [
+      "pivx"
+    ],
+    "wallets": [
+      "DFn1AWQ6ddHjgKKYjjZNAhn1apMqWA37ao"
+    ]
+  },
+  "polkadot": {
+    "chains": [
+      "polkadot"
+    ],
+    "wallets": [
+      "12v9VfqQ6hAU8LEYkCk8fNbbce3LmrJV3nSpB6AN7XxrACQk"
+    ]
+  },
+  "qtum": {
+    "chains": [
+      "qtum"
+    ],
+    "wallets": [
+      "Qf9upYkJdqAjBqrogbs46mu5YCDAmHUekZ"
+    ]
+  },
+  "radix": {
+    "chains": [
+      "radix"
+    ],
+    "wallets": []
+  },
+  "ravencoin": {
+    "chains": [
+      "ravencoin"
+    ],
+    "wallets": [
+      "RJRv51w2JRwK8QYSPtcbASeGErv8zTMtob"
+    ]
+  },
+  "ronin": {
+    "chains": [
+      "ronin"
+    ],
+    "wallets": [
+      "ronin:D8ffc75B7Ae84CF01fca36dd8C66898a59ac6F82"
+    ]
+  },
+  "saga": {
+    "chains": [
+      "saga"
+    ],
+    "wallets": []
+  },
+  "sei": {
+    "chains": [
+      "sei"
+    ],
+    "wallets": [
+      "sei1ahcqwul0kj3zws36295hgt54ygkq8uunvpwn3k"
+    ]
+  },
+  "solana": {
+    "chains": [
+      "solana"
+    ],
+    "wallets": [
+      "CFoeqMpuSf4piwTNNu2skJkWduitV9i6VU2PGTPepyws"
+    ]
+  },
+  "stacks": {
+    "chains": [
+      "stacks"
+    ],
+    "wallets": []
+  },
+  "starknet": {
+    "chains": [
+      "starknet"
+    ],
+    "wallets": []
+  },
+  "stellar": {
+    "chains": [
+      "stellar"
+    ],
+    "wallets": [
+      "GD37ZPLA2SWQKGPPWJXDH2I6SC6CQTH53LBC2FOFRLPPWU6L6TQRKPOX"
+    ]
+  },
+  "sui": {
+    "chains": [
+      "sui"
+    ],
+    "wallets": [
+      "0xe99961ab0d7e94c7c76b24a3da27eeefef7f9935ec42d40c5103d7b2d3e1718f"
+    ]
+  },
+  "syscoin": {
+    "chains": [
+      "syscoin"
+    ],
+    "wallets": [
+      "sys1qad6g6qf6al8sc8yl9459dkwm7yxqujph9jgrln"
+    ]
+  },
+  "terra": {
+    "chains": [
+      "terra"
+    ],
+    "wallets": [
+      "terra1m97xtq22ykaksdl8csu8lxh0zerf3c7pymc3vz"
+    ]
+  },
+  "terra_classic": {
+    "chains": [
+      "terra_classic"
+    ],
+    "wallets": [
+      "terra1m97xtq22ykaksdl8csu8lxh0zerf3c7pymc3vz"
+    ]
+  },
+  "tezos": {
+    "chains": [
+      "tezos"
+    ],
+    "wallets": [
+      "tz1NNenDYBHesPWfdA2Gxye42HrBGu3m1gqC"
+    ]
+  },
+  "theta": {
+    "chains": [
+      "theta"
+    ],
+    "wallets": [
+      "0x61D096f1d166Bbacc6EeF4D80FB8Dc26AE64723F"
+    ]
+  },
+  "thorchain": {
+    "chains": [
+      "thorchain"
+    ],
+    "wallets": [
+      "thor1xy7rcrtp5h0dgjke5hkrv6jm068y8m2t6f692w"
+    ]
+  },
+  "ton": {
+    "chains": [
+      "ton"
+    ],
+    "wallets": [
+      "UQAsMFagq2HJavn7SeRpJNKNeb4mkqD7xvXT2IsugXq-1HK3"
+    ]
+  },
+  "tron": {
+    "chains": [
+      "tron"
+    ],
+    "wallets": [
+      "TS5JBFiFLacLyMB3HBp8oKDfnJyTE4yvDz"
+    ]
+  },
+  "turing_bitchain": {
+    "chains": [
+      "turing_bitchain"
+    ],
+    "wallets": []
+  },
+  "vaulta": {
+    "chains": [
+      "vaulta"
+    ],
+    "wallets": [
+      "EOS5sPZAZVVhbvXDcGQJUhEaxZG3Qg2iNCsgfvNU7UReAc6yuWSw9"
+    ]
+  },
+  "venom": {
+    "chains": [
+      "venom"
+    ],
+    "wallets": []
+  },
+  "verge": {
+    "chains": [
+      "verge"
+    ],
+    "wallets": [
+      "DDPtGGpJTM5si2eyfA7ggqSHK4B9VsEM5z"
+    ]
+  },
+  "waves": {
+    "chains": [
+      "waves"
+    ],
+    "wallets": [
+      "3PGcBCuE5FHuUYwNJpbDtdF8msKbuBztD5h"
+    ]
+  },
+  "wax": {
+    "chains": [
+      "wax"
+    ],
+    "wallets": [
+      "EOS5sPZAZVVhbvXDcGQJUhEaxZG3Qg2iNCsgfvNU7UReAc6yuWSw9"
+    ]
+  },
+  "xdc_network": {
+    "chains": [
+      "xdc_network"
+    ],
+    "wallets": []
+  },
+  "xpr_network": {
+    "chains": [
+      "xpr_network"
+    ],
+    "wallets": []
+  },
+  "xrp_ledger": {
+    "chains": [
+      "xrp_ledger"
+    ],
+    "wallets": [
+      "rhwmRRwPxmKoMhcm8mdMJqYU4rGhE58X41"
+    ]
+  },
+  "zcash": {
+    "chains": [
+      "zcash"
+    ],
+    "wallets": [
+      "t1L3bQjfNw6dtKz1bdL5uceTLjXDSuVmnjk"
+    ]
+  }
+}

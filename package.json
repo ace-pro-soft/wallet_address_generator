@@ -1,0 +1,40 @@
+{
+  "name": "wallet-json-generator",
+  "version": "4.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --expose-gc src/index.mjs",
+    "check": "node --check src/index.mjs && node --check src/groups.mjs && node --check src/wallet-file.mjs && node --check src/address-codecs.mjs && node --check src/slip10.mjs && node --check src/extra-derivers.mjs && node --check src/advanced-derivers.mjs && node --check src/limitations.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@avalanche-sdk/client": "latest",
+    "@demox-labs/aleo-hd-key": "latest",
+    "@initia/initia.js": "latest",
+    "@iota/iota-sdk": "1.6.1",
+    "@noble/ed25519": "latest",
+    "@noble/hashes": "1.8.0",
+    "@okxweb3/coin-kaspa": "2.4.10",
+    "@okxweb3/coin-stacks": "2.4.10",
+    "@okxweb3/coin-starknet": "2.4.10",
+    "@polkadot/keyring": "latest",
+    "@polkadot/util-crypto": "latest",
+    "@provablehq/sdk": "latest",
+    "@radixdlt/radix-engine-toolkit": "latest",
+    "@scure/base": "1.2.6",
+    "@scure/bip32": "1.7.0",
+    "@scure/bip39": "1.6.0",
+    "@trustwallet/wallet-core": "latest",
+    "casper-js-sdk": "5.0.12",
+    "liquidjs-lib": "latest",
+    "nem-sdk": "latest",
+    "patch-package": "8.0.1",
+    "slip77": "latest",
+    "tbc-lib-js": "latest",
+    "tiny-secp256k1": "latest"
+  },
+  "engines": {
+    "node": ">=20 <25"
+  }
+}
